@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz - Introduction à l'informatique</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(90deg,#0f2027,#203a43,#2c5364);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 { color: #00ffcc; }
+    img {
+      width: 120px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+    .timer {
+      font-size: 22px;
+      margin: 15px 0;
+      font-weight: bold;
+      color: #ffcc00;
+      padding: 10px;
+      border: 2px solid #ffcc00;
+      display: inline-block;
+      border-radius: 10px;
+    }
+    .question {
+      margin: 15px 0;
+      text-align: left;
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+    }
+    label { display: block; margin: 5px 0; cursor: pointer; }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+    button:hover { background: #00ccaa; }
+    #result {
+      font-size: 22px;
+      margin-top: 20px;
+      font-weight: bold;
+      color: #ffd700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO HACKER LEAGUE -->
+  <img src="téléchargement.jpg" alt="Logo Hacker League">
+
+  <h1>Quiz : Introduction à l'informatique</h1>
+  <div class="timer" id="timer">Temps restant : 10:00</div>
+
+  <form id="quizForm">
+    <!-- Questions 1 à 10 -->
+    <div class="question">
+      <p>1. Le terme « informatique » est formé à partir de :</p>
+      <label><input type="radio" name="q1" value="a"> Information + Automatique</label>
+      <label><input type="radio" name="q1" value="b"> Internet + Mathématique</label>
+      <label><input type="radio" name="q1" value="c"> Instruction + Machine</label>
+      <label><input type="radio" name="q1" value="d"> Interface + Mécanique</label>
+    </div>
+    <div class="question">
+      <p>2. Lequel de ces éléments est un périphérique d’entrée ?</p>
+      <label><input type="radio" name="q2" value="a"> Écran</label>
+      <label><input type="radio" name="q2" value="b"> Clavier</label>
+      <label><input type="radio" name="q2" value="c"> Imprimante</label>
+      <label><input type="radio" name="q2" value="d"> Haut-parleur</label>
+    </div>
+    <div class="question">
+      <p>3. Quel est le langage de base compris par l’ordinateur ?</p>
+      <label><input type="radio" name="q3" value="a"> HTML</label>
+      <label><input type="radio" name="q3" value="b"> Assembleur</label>
+      <label><input type="radio" name="q3" value="c"> Binaire (0 et 1)</label>
+      <label><input type="radio" name="q3" value="d"> Python</label>
+    </div>
+    <div class="question">
+      <p>4. Qui est considéré comme l’un des fondateurs de l’informatique moderne ?</p>
+      <label><input type="radio" name="q4" value="a"> Charles Babbage</label>
+      <label><input type="radio" name="q4" value="b"> Alan Turing</label>
+      <label><input type="radio" name="q4" value="c"> Steve Jobs</label>
+      <label><input type="radio" name="q4" value="d"> Bill Gates</label>
+    </div>
+    <div class="question">
+      <p>5. La mémoire RAM est :</p>
+      <label><input type="radio" name="q5" value="a"> Permanente</label>
+      <label><input type="radio" name="q5" value="b"> Volatile</label>
+      <label><input type="radio" name="q5" value="c"> Une mémoire morte</label>
+      <label><input type="radio" name="q5" value="d"> Une mémoire externe</label>
+    </div>
+    <div class="question">
+      <p>6. Parmi ces logiciels, lequel est un système d’exploitation ?</p>
+      <label><input type="radio" name="q6" value="a"> Microsoft Word</label>
+      <label><input type="radio" name="q6" value="b"> Google Chrome</label>
+      <label><input type="radio" name="q6" value="c"> Windows 10</label>
+      <label><input type="radio" name="q6" value="d"> Photoshop</label>
+    </div>
+    <div class="question">
+      <p>7. L’unité de base de l’information en informatique est :</p>
+      <label><input type="radio" name="q7" value="a"> Octet</label>
+      <label><input type="radio" name="q7" value="b"> Bit</label>
+      <label><input type="radio" name="q7" value="c"> Kilobit</label>
+      <label><input type="radio" name="q7" value="d"> Mégaoctet</label>
+    </div>
+    <div class="question">
+      <p>8. Le disque dur (HDD ou SSD) est principalement utilisé pour :</p>
+      <label><input type="radio" name="q8" value="a"> Stocker les données de manière permanente</label>
+      <label><input type="radio" name="q8" value="b"> Fournir de l’électricité</label>
+      <label><input type="radio" name="q8" value="c"> Exécuter les calculs de l’ordinateur</label>
+      <label><input type="radio" name="q8" value="d"> Connecter les périphériques</label>
+    </div>
+    <div class="question">
+      <p>9. Quel est le rôle principal du processeur (CPU) ?</p>
+      <label><input type="radio" name="q9" value="a"> Exécuter les instructions</label>
+      <label><input type="radio" name="q9" value="b"> Stocker les fichiers</label>
+      <label><input type="radio" name="q9" value="c"> Fournir la connexion Internet</label>
+      <label><input type="radio" name="q9" value="d"> Gérer uniquement les graphiques</label>
+    </div>
+    <div class="question">
+      <p>10. Lequel de ces périphériques est un périphérique de sortie ?</p>
+      <label><input type="radio" name="q10" value="a"> Scanner</label>
+      <label><input type="radio" name="q10" value="b"> Microphone</label>
+      <label><input type="radio" name="q10" value="c"> Imprimante</label>
+      <label><input type="radio" name="q10" value="d"> Clavier</label>
+    </div>
+
+    <button type="button" onclick="submitQuiz()">Terminer</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script>
+    const correctAnswers = {
+      q1: "a", q2: "b", q3: "c", q4: "b", q5: "b",
+      q6: "c", q7: "b", q8: "a", q9: "a", q10: "c"
+    };
+
+    // Timer 10 minutes mais un peu plus rapide
+    let time = 10 * 60;
+    const timerElement = document.getElementById("timer");
+
+    function updateTimer() {
+      let minutes = Math.floor(time / 60);
+      let seconds = time % 60;
+      timerElement.textContent = `Temps restant : ${minutes}:${seconds < 10 ? "0" : ""}${seconds}`;
+      if (time <= 0) {
+        clearInterval(timerInterval);
+        submitQuiz();
+      }
+      time--;
+    }
+
+    // Intervalle un peu plus rapide (0.8s au lieu de 1s)
+    let timerInterval = setInterval(updateTimer, 800);
+
+    function submitQuiz() {
+      const form = document.getElementById("quizForm");
+      let score = 0;
+      for (let q in correctAnswers) {
+        const selected = form.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === correctAnswers[q]) {
+          score++;
+        }
+      }
+      let note = (score / 10) * 20;
+      document.getElementById("result").innerHTML = `✅ Score : ${score}/10<br>📊 Note : ${note.toFixed(2)}/20`;
+      clearInterval(timerInterval);
+    }
+  </script>
+
+</body>
+</html>
